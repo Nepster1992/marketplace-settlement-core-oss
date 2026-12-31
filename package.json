@@ -1,0 +1,16 @@
+{
+  "name": "marketplace-settlement-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dependency-free exact minor-unit marketplace reconciliation core",
+  "type": "module",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.js"
+  },
+  "license": "MIT"
+}

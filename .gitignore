@@ -1,0 +1,18 @@
+# Keep sensitive local data and generated files out of commits
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.db
+*.csv
+*.xlsx
+*.xls
+*.log
+*.zip
+reports/
+exports/
+data/
+node_modules/
+.DS_Store
